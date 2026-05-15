@@ -46,14 +46,14 @@ const navGroups: NavGroup[] = [
     items: [
       {
         label: "Dashboard",
-        href: "#dashboard",
+        href: "/dashboard",
         icon: LayoutDashboard,
         color: "text-sky-500 bg-sky-500/10",
         active: true,
       },
       {
         label: "Calendar",
-        href: "#calendar",
+        href: "/calendar",
         icon: CalendarDays,
         color: "text-emerald-500 bg-emerald-500/10",
       },
